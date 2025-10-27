@@ -1,0 +1,1 @@
+Blok catch(e) harus di akhir karena menangani semua jenis exception umum yang belum tertangani oleh on.

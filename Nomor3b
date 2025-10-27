@@ -1,0 +1,2 @@
+Blok finally selalu dijalankan, baik ada error maupun tidak. 
+Biasanya digunakan untuk menutup file, koneksi, atau membersihkan resource.

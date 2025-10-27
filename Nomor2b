@@ -1,0 +1,2 @@
+Kode di dalam try menghasilkan error, lalu catch menangkap error tersebut agar program 
+tetap berjalan dan melanjutkan ke baris berikutnya.

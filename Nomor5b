@@ -1,0 +1,5 @@
+CreateExceptionHandling adalah custom exception.
+
+throw digunakan untuk melempar error buatan sendiri.
+
+catch(e, s) menangkap error (e) dan stack trace (s) untuk membantu debugging.

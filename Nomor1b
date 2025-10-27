@@ -1,0 +1,2 @@
+program langsung berhenti karena pembagian nol tidak dapat dilakukan. 
+dan, tidak ada try-catch untuk menangani eror tsb.
